@@ -28,6 +28,13 @@ document.addEventListener("DOMContentLoaded", () => {
       : emptyState("Coaching staff coming soon", "Add coaches in data/roster.js to have them show up here.");
   }
 
+  // Tournament entry history, from competitors' own Tabroom CSV exports (see data/history.js)
+  const historyMount = document.querySelector("[data-history]");
+  if (historyMount && typeof HISTORY !== "undefined") {
+    historyMount.innerHTML = HISTORY.length ? renderHistoryTable(HISTORY) :
+      emptyState("No tournament history yet", "Export your results from Tabroom (My Results → Download CSV) and add them to data/history.js.");
+  }
+
   // Scroll reveal
   const revealEls = document.querySelectorAll(".reveal");
   if (revealEls.length && "IntersectionObserver" in window) {
@@ -94,6 +101,27 @@ function renderResultCard(r) {
       <h3>${esc(r.students)}</h3>
       <p class="meta">${esc(r.event)} &middot; ${esc(r.tournament)} &middot; ${fmtDate(r.date)}</p>
       ${link}
+    </div>
+  `;
+}
+
+function renderHistoryTable(rows) {
+  const sorted = [...rows].sort((a, b) => b.date.localeCompare(a.date));
+  return `
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Date</th><th>Tournament</th><th>Event</th><th>Competitors</th></tr></thead>
+        <tbody>
+          ${sorted.map(r => `
+            <tr>
+              <td class="muted">${fmtDate(r.date)}</td>
+              <td>${esc(r.tournament)}</td>
+              <td class="muted">${esc(r.event)}</td>
+              <td>${esc(r.competitors)}</td>
+            </tr>
+          `).join("")}
+        </tbody>
+      </table>
     </div>
   `;
 }
