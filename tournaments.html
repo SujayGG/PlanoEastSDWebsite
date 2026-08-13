@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tournaments | Plano East Speech &amp; Debate</title>
+<meta name="description" content="Plano East Panthers tournament schedule and the tournaments we host, with live data from Tabroom.">
+<link rel="icon" href="assets/panther-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <svg class="mark" viewBox="0 0 100 100" fill="currentColor"><ellipse cx="50" cy="62" rx="26" ry="20"/><ellipse cx="20" cy="34" rx="12" ry="15"/><ellipse cx="42" cy="20" rx="10.5" ry="13.5"/><ellipse cx="66" cy="20" rx="10.5" ry="13.5"/><ellipse cx="84" cy="36" rx="11.5" ry="14"/></svg>
+      Plano East <strong>Panthers</strong> Speech &amp; Debate
+    </a>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Home</a>
+      <a href="events.html">Events</a>
+      <a href="tournaments.html" class="current">Tournaments</a>
+      <a href="results.html">Results</a>
+      <a href="resources.html">Resources</a>
+      <a href="about.html">About</a>
+      <a href="join.html" class="nav-cta">Join</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Where we compete</span>
+    <h1>Tournaments</h1>
+    <p>Our season schedule, plus the tournament Plano East hosts each year &mdash; pulled straight from Tabroom.com's public tournament record.</p>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Hosted by us</span>
+      <h2>Tournaments we run</h2>
+    </div>
+    <div data-tournaments></div>
+    <p style="font-size:0.9rem">Looking for pairings, ballots, or full results? <a href="https://www.tabroom.com" target="_blank" rel="noopener">Tabroom.com</a> has the live version of everything above.</p>
+  </div>
+</section>
+
+<section class="tight panel-bg">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Season schedule</span>
+      <h2>Where Panthers travel</h2>
+    </div>
+
+    <div class="editable-note">
+      <strong>Coach/captain note:</strong>&nbsp;this table is a placeholder &mdash; swap in the real season schedule (dates, tournament names, locations) at the start of each year. Edit the rows directly in <code>tournaments.html</code>.
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Date</th><th>Tournament</th><th>Location</th><th>Events</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Sept 2025</td><td>[Season opener &ndash; TBD]</td><td class="muted">[City, TX]</td><td class="muted">All events</td></tr>
+          <tr><td>Oct 2025</td><td>[Fall invitational &ndash; TBD]</td><td class="muted">[City, TX]</td><td class="muted">Debate &amp; Speech</td></tr>
+          <tr><td>Jan 2026</td><td>Plano East TFA TOC</td><td>Plano, TX</td><td>All events &mdash; hosted by us</td></tr>
+          <tr><td>Feb 2026</td><td>[District qualifier &ndash; TBD]</td><td class="muted">[City, TX]</td><td class="muted">All events</td></tr>
+          <tr><td>Apr 2026</td><td>[TFA/NSDA State &ndash; TBD]</td><td class="muted">[City, TX]</td><td class="muted">Qualified events</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Plano East Speech &amp; Debate</h4>
+        <p style="color:var(--muted); font-size:0.9rem; max-width:32ch;">Part of Plano East Senior High School activities, Plano ISD. Go Panthers.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="tournaments.html">Tournaments</a></li>
+          <li><a href="results.html">Results</a></li>
+          <li><a href="resources.html">Resources</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Program</h4>
+        <ul>
+          <li><a href="about.html">About &amp; Coaches</a></li>
+          <li><a href="join.html">Join the Team</a></li>
+          <li><a href="https://www.tabroom.com" target="_blank" rel="noopener">Tabroom.com</a></li>
+          <li><a href="https://www.speechanddebate.org" target="_blank" rel="noopener">NSDA</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Plano East Speech &amp; Debate</span>
+      <span>Plano East Senior High School &middot; Plano ISD</span>
+    </div>
+  </div>
+</footer>
+
+<script src="data/tournaments.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
