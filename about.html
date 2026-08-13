@@ -41,7 +41,7 @@
 </section>
 
 <section class="tight">
-  <div class="container two-col">
+  <div class="container two-col reveal">
     <div>
       <span class="eyebrow">Mission</span>
       <h2>Building articulate Panthers</h2>
@@ -49,6 +49,10 @@
         <strong>Coach note:</strong>&nbsp;replace this paragraph with the program's official mission statement.
       </div>
       <p>Plano East Speech &amp; Debate exists to give every student &mdash; regardless of experience &mdash; the research skills, public speaking confidence, and competitive edge to succeed in and out of the round. We compete across the full slate of TFA and NSDA events and welcome first-time competitors every season.</p>
+      <div class="quote-block">
+        &ldquo;Every round is a chance to think faster, argue sharper, and listen better than the last one.&rdquo;
+        <cite>&mdash; Panthers Speech &amp; Debate</cite>
+      </div>
     </div>
     <div>
       <span class="eyebrow">By the numbers</span>
@@ -56,6 +60,8 @@
       <div class="grid cols-2">
         <div class="card"><h3>16</h3><p>Events offered at our home tournament</p></div>
         <div class="card"><h3>TFA</h3><p>Texas circuit, plus NSDA national events</p></div>
+        <div class="card"><h3>5</h3><p>Debate formats: Policy, LD, PF, World Schools, Congress</p></div>
+        <div class="card"><h3>10</h3><p>Individual speech events, from Oratory to Duo</p></div>
       </div>
     </div>
   </div>
@@ -68,23 +74,38 @@
       <h2>Coaches</h2>
     </div>
     <div class="editable-note">
-      <strong>Coach note:</strong>&nbsp;swap in real names, titles, and event specialties below.
+      <strong>Coach note:</strong>&nbsp;coaches render from <code>data/roster.js</code> &mdash; add real names/roles/bios there, no HTML needed.
     </div>
-    <div class="grid">
-      <div class="card">
-        <span class="tag">Head Coach</span>
-        <h3>[Coach Name]</h3>
-        <p>[A line about background/specialty.]</p>
+    <div class="grid reveal" data-roster></div>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Season arc</span>
+      <h2>How a Panther season runs</h2>
+    </div>
+    <div class="timeline reveal">
+      <div class="timeline-item">
+        <div class="when">Late Summer</div>
+        <h4>Tryouts &amp; event placement</h4>
+        <p>New and returning members pick an event with coaches; novices get paired with a mentor.</p>
       </div>
-      <div class="card">
-        <span class="tag">Assistant Coach</span>
-        <h3>[Coach Name]</h3>
-        <p>[Debate or speech specialty.]</p>
+      <div class="timeline-item">
+        <div class="when">Fall</div>
+        <h4>Local &amp; regional invitationals</h4>
+        <p>First tournaments of the year &mdash; low pressure, high rep count.</p>
       </div>
-      <div class="card">
-        <span class="tag">Assistant Coach</span>
-        <h3>[Coach Name]</h3>
-        <p>[Debate or speech specialty.]</p>
+      <div class="timeline-item">
+        <div class="when">January</div>
+        <h4>We host: Plano East TFA TOC</h4>
+        <p>Our home tournament, offering TOC speech bids across all 16 events.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="when">Spring</div>
+        <h4>District, State &amp; national qualifiers</h4>
+        <p>The circuit tightens &mdash; TFA State and NSDA Nationals qualification are on the line.</p>
       </div>
     </div>
   </div>
@@ -124,6 +145,7 @@
 </footer>
 
 <script src="data/tournaments.js"></script>
+<script src="data/roster.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>

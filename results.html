@@ -43,46 +43,15 @@
 <section class="tight">
   <div class="container">
     <div class="editable-note">
-      <strong>Coach/captain note:</strong>&nbsp;the cards below are placeholders. After each tournament, swap in real results (student names, event, tournament, placement). Keep entries short &mdash; one line each.
+      <strong>Coach/captain note:</strong>&nbsp;results below come from <code>data/results.js</code> &mdash; edit that file to add real results (it's a plain list, no HTML needed). The dashed "Example" cards show the format; delete them once real results are in.
     </div>
 
-    <div class="grid">
-      <div class="card">
-        <span class="tag">Jan 2026</span>
-        <h3>[Student Name] &mdash; Finalist</h3>
-        <p>[Event], Plano East TFA TOC</p>
-      </div>
-      <div class="card">
-        <span class="tag">[Month] 2026</span>
-        <h3>[Student Names] &mdash; Quarterfinalist</h3>
-        <p>[Event], [Tournament name]</p>
-      </div>
-      <div class="card">
-        <span class="tag">[Month] 2026</span>
-        <h3>[Student Name] &mdash; Champion</h3>
-        <p>[Event], [Tournament name]</p>
-      </div>
-      <div class="card">
-        <span class="tag">[Month] 2026</span>
-        <h3>[Student Name] &mdash; TOC Bid</h3>
-        <p>[Event], [Tournament name]</p>
-      </div>
-      <div class="card">
-        <span class="tag">[Month] 2026</span>
-        <h3>[Student Names] &mdash; Semifinalist</h3>
-        <p>[Event], [Tournament name]</p>
-      </div>
-      <div class="card">
-        <span class="tag">[Month] 2026</span>
-        <h3>[Student Name] &mdash; Top Speaker</h3>
-        <p>[Event], [Tournament name]</p>
-      </div>
-    </div>
+    <div class="grid reveal" data-results></div>
   </div>
 </section>
 
 <section class="tight panel-bg">
-  <div class="container two-col">
+  <div class="container two-col reveal">
     <div>
       <span class="eyebrow">Full record</span>
       <h2>Every ballot, every round</h2>
@@ -132,6 +101,7 @@
 </footer>
 
 <script src="data/tournaments.js"></script>
+<script src="data/results.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>
